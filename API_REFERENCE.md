@@ -7,7 +7,7 @@ http://localhost:3000
 
 ## Response Format
 
-All API responses follow a standardized JSON format:
+All API responses follow a standardized JSON format
 
 **Success Response:**
 ```json
